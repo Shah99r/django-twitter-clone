@@ -1,0 +1,21 @@
+# Python artifacts
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv
+
+# Django stuff
+media
+static
+
+# Database
+*.sqlite3
+
+# VS Code
+/.vscode
+
+# Git
+.git

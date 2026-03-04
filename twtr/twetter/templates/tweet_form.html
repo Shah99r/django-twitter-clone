@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+
+{% block title %}twitter{% endblock %}
+
+{% block content %} 
+<h1 class = "text-center mt-4">Welcome to Twitter</h1>
+<h2>
+    {% if form.instance.id %}Edit Tweet
+    {% else %}Create a Tweet{% endif %}
+</h2>
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">
+        {% if form.instance.id %}Update Tweet
+        {% else %}Create Tweet{% endif %}
+    </button>
+{% endblock %}
